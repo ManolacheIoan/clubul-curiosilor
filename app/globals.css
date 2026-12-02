@@ -3376,3 +3376,14 @@ a.contact-card:hover {
 .rooms__more {
   margin-top: 32px;
 }
+
+/* Banda „site demonstrativ” de deasupra antetului */
+.demo-band {
+  background: #1e2b26;
+  color: #fffaf0;
+  font-size: 12px;
+  line-height: 1.4;
+  letter-spacing: 0.02em;
+  text-align: center;
+  padding: 6px 12px;
+}

@@ -29,7 +29,7 @@ export type StaffMember = {
 export const staff: StaffMember[] = [
   {
     slug: "laura-georgescu",
-    name: "Laura Georgescu",
+    name: "Directoare [exemplu]",
     role: "Directoare și psiholog educațional",
     specialties: ["Adaptarea copiilor noi", "Comunicarea cu părinții", "Dezvoltare emoțională"],
     bio: "A pornit Clubul cu ideea că un copil curios e un copil care învață. Discută cu fiecare familie înainte de înscriere și e omul la care suni când ceva te îngrijorează.",
@@ -39,7 +39,7 @@ export const staff: StaffMember[] = [
   },
   {
     slug: "ioana-dumitrescu",
-    name: "Ioana Dumitrescu",
+    name: "Coordonatoare after-school [exemplu]",
     role: "Coordonatoare after-school",
     specialties: ["Ajutor la teme, clasele I–IV", "Lectură", "Organizarea timpului"],
     bio: "Profesoară pentru învățământul primar, știe cum să transforme o temă grea într-una pe care copilul o înțelege. Coordonează echipa de după-amiază.",
@@ -49,7 +49,7 @@ export const staff: StaffMember[] = [
   },
   {
     slug: "andrei-stan",
-    name: "Andrei Stan",
+    name: "Profesor de limbi străine [exemplu]",
     role: "Profesor de engleză și spaniolă",
     specialties: ["Engleză prin joacă", "Spaniolă", "Pregătire pentru examene de limbă"],
     bio: "A predat limbi străine în mai multe țări și aduce la fiecare lecție câte o poveste de călătorie. Crede că o limbă se învață vorbind, nu doar scriind.",
@@ -59,7 +59,7 @@ export const staff: StaffMember[] = [
   },
   {
     slug: "elena-vasilescu",
-    name: "Elena Vasilescu",
+    name: "Profesoară de limbi străine [exemplu]",
     role: "Profesoară de germană și franceză",
     specialties: ["Germană", "Franceză", "Teatru de păpuși în limbi străine"],
     bio: "Folosește povești, păpuși și rețete ca să-i facă pe copii să îndrăgească limbile străine. Elevii ei țin un „pașaport” cu ștampile pentru fiecare cuvânt nou.",
@@ -69,7 +69,7 @@ export const staff: StaffMember[] = [
   },
   {
     slug: "mihai-ionescu",
-    name: "Mihai Ionescu",
+    name: "Instructor de robotică [exemplu]",
     role: "Instructor de robotică și științe",
     specialties: ["Robotică", "Programare vizuală", "Experimente de fizică și chimie"],
     bio: "Inginer de formare, a descoperit că îi place mai mult să le arate copiilor cum funcționează lucrurile decât să le construiască singur. Laboratorul lui e cel mai zgomotos loc din Club.",
@@ -79,7 +79,7 @@ export const staff: StaffMember[] = [
   },
   {
     slug: "ana-popa",
-    name: "Ana Popa",
+    name: "Educatoare de arte [exemplu]",
     role: "Educatoare de arte și teatru",
     specialties: ["Pictură și modelaj", "Teatru și improvizație", "Decoruri și costume"],
     bio: "Artist plastic și actriță amatoare, îi învață pe copii că nu există desen greșit și că scena e un loc în care curajul crește.",
@@ -89,7 +89,7 @@ export const staff: StaffMember[] = [
   },
   {
     slug: "radu-marinescu",
-    name: "Radu Marinescu",
+    name: "Profesor de muzică [exemplu]",
     role: "Profesor de muzică și șah",
     specialties: ["Muzică și ritm", "Șah", "Jocuri de logică"],
     bio: "Pianist și jucător de șah, crede că muzica și șahul au ceva în comun: amândouă te învață să asculți și să gândești înainte.",
@@ -99,7 +99,7 @@ export const staff: StaffMember[] = [
   },
   {
     slug: "cristina-neagu",
-    name: "Cristina Neagu",
+    name: "Instructoare de sport [exemplu]",
     role: "Instructoare de sport și ateliere de gătit",
     specialties: ["Sport și mișcare", "Gătit pentru copii", "Nutriție pe înțelesul copiilor"],
     bio: "Profesoară de educație fizică și mare iubitoare de gătit, are grijă ca exploratorii să se miște zilnic și să mănânce sănătos.",
@@ -109,7 +109,7 @@ export const staff: StaffMember[] = [
   },
   {
     slug: "sorin-pavel",
-    name: "Sorin Pavel",
+    name: "Responsabil siguranță [exemplu]",
     role: "Responsabil siguranță și prim ajutor",
     specialties: ["Prim ajutor pediatric", "Procedura de preluare", "Evidența alergiilor"],
     bio: "Se ocupă de partea pe care copiii nu o văd: trusa de prim ajutor, listele de preluare, alergiile, exercițiile de evacuare. Îi știe pe toți copiii pe nume.",

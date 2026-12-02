@@ -10,9 +10,9 @@ export const site = {
   shortDescription:
     "after-school cu ajutor la teme, cursuri de limbi străine, ateliere de știință, artă, robotică și sport, plus tabere în fiecare vacanță.",
   /** Telefon afișat și varianta pentru linkul tel: (format internațional). */
-  phone: "0745 200 300",
-  phoneHref: "+40745200300",
-  email: "salut@clubulcuriosilor.ro",
+  phone: "07XX XXX XXX",
+  phoneHref: "+40700000000",
+  email: "contact@exemplu.ro",
   /** Zona deservită: centrul este fictiv, deci nu are adresă exactă. */
   area: "România",
   addressNote: "Adresa exactă o primești la telefon, odată cu programarea vizitei.",
@@ -36,8 +36,8 @@ export const site = {
   /** Datele firmei din subsol și din termeni. Centrul e fictiv: valorile sunt doar exemple. */
   legal: {
     company: `${BUSINESS_NAME} SRL`,
-    cui: "RO00000000",
-    regCom: "J00/0000/2026",
+    cui: "[de completat]",
+    regCom: "[de completat]",
     /** Protecția consumatorilor: legături cerute pe site-urile firmelor din România. */
     anpcUrl: "https://anpc.ro/",
     anpcSalUrl: "https://anpc.ro/ce-este-sal/",
