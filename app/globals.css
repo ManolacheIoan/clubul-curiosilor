@@ -1121,8 +1121,15 @@ main:focus {
   bottom: 30%;
 }
 @media (min-width: 900px) {
+  /* Hero centrat vertical în ecran (minus bara demo de 28px și header) */
   .hero {
-    padding-block: 64px 88px;
+    display: flex;
+    align-items: center;
+    min-height: calc(100svh - var(--header-h) - 28px);
+    padding-block: 56px;
+  }
+  .hero__inner {
+    width: 100%;
   }
   .hero__inner {
     grid-template-columns: 1.05fr 1fr;
